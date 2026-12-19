@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-cream-100 text-charcoal-700 font-sans antialiased; }
+  h1, h2, h3, h4 { @apply font-display tracking-wide; }
+}
+
+@layer components {
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-forest-700 text-cream-50 font-medium hover:bg-forest-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-secondary { @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-transparent border border-forest-700 text-forest-700 font-medium hover:bg-forest-50 transition-colors; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md text-charcoal-500 hover:text-forest-700 hover:bg-forest-50 transition-colors; }
+  .input-base { @apply w-full px-4 py-3 rounded-lg border border-cream-300 bg-white focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition; }
+  .card { @apply bg-white rounded-2xl shadow-sm hover:shadow-xl transition-shadow overflow-hidden; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

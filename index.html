@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Discover Sri Lanka Your Way — personalized tours with a local guide." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+    <title>Sampa Ceylon Tour — Your Journey. Your Way.</title>
+      <style>
+      #boot-loader{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:radial-gradient(120% 120% at 50% 30%,#123B2C 0%,#0C2B21 55%,#071F17 100%);transition:opacity .55s ease;font-family:Oswald,Arial,sans-serif}
+      #boot-loader.done{opacity:0;pointer-events:none}
+      #boot-loader .s-path{stroke-dasharray:1200;stroke-dashoffset:1200;animation:sDraw 1.4s ease forwards}
+      #boot-loader .s-dots{opacity:0;animation:sFade .8s ease .7s forwards}
+      #boot-loader .s-pin{opacity:0;transform-origin:372px 100px;animation:sPin .5s cubic-bezier(.2,1.6,.4,1) 1.05s forwards}
+      @keyframes sDraw{to{stroke-dashoffset:0}}
+      @keyframes sFade{to{opacity:1}}
+      @keyframes sPin{from{opacity:0;transform:scale(.4) translateY(-26px)}to{opacity:1;transform:scale(1) translateY(0)}}
+      #boot-loader .b-name{color:#F7F3EA;font-size:clamp(20px,4.5vw,30px);letter-spacing:.32em;text-transform:uppercase;text-align:center;padding-left:.32em;opacity:0;animation:sFade .9s ease .45s forwards}
+      #boot-loader .b-name b{color:#C9A227;font-weight:600}
+      #boot-loader .b-tag{color:rgba(247,243,234,.65);font-size:12px;letter-spacing:.28em;text-transform:uppercase;padding-left:.28em;opacity:0;animation:sFade .9s ease .75s forwards}
+      #boot-loader .b-bar{width:min(220px,55vw);height:2px;background:rgba(247,243,234,.15);border-radius:99px;overflow:hidden;margin-top:6px}
+      #boot-loader .b-bar i{display:block;height:100%;width:40%;border-radius:99px;background:linear-gradient(90deg,#C9A227,#E9C766);animation:sBar 1.15s ease-in-out infinite}
+      @keyframes sBar{0%{transform:translateX(-110%)}100%{transform:translateX(280%)}}
+    </style>
+  </head>
+  <body>
+        <div id="boot-loader">
+      <svg width="104" height="104" viewBox="0 0 512 512" aria-hidden="true">
+        <path class="s-path" d="M356 150 C330 104 272 84 224 104 C168 128 160 190 196 228 C232 266 300 272 330 306 C362 342 348 404 296 428 C244 452 176 432 148 380" fill="none" stroke="#F7F3EA" stroke-width="52" stroke-linecap="round"/>
+        <path class="s-dots" d="M356 150 C330 104 272 84 224 104 C168 128 160 190 196 228 C232 266 300 272 330 306 C362 342 348 404 296 428 C244 452 176 432 148 380" fill="none" stroke="#C9A227" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 30"/>
+        <g class="s-pin"><path d="M372 52 c-24 0-40 17-40 38 0 27 40 60 40 60 s40-33 40-60 c0-21-16-38-40-38z" fill="#C9A227"/><circle cx="372" cy="90" r="14" fill="#F7F3EA"/></g>
+      </svg>
+      <div class="b-name">Sampa <b>Ceylon</b> Tour</div>
+      <div class="b-tag">Your Journey. Your Way.</div>
+      <div class="b-bar"><i></i></div>
+    </div>
+    <script>setTimeout(function(){var l=document.getElementById("boot-loader");if(l){l.classList.add("done");setTimeout(function(){l.remove()},700)}},6000);</script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
