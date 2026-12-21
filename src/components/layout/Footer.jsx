@@ -37,7 +37,7 @@ export function Footer() {
         <div>
           <div className="flex items-center gap-2.5 mb-2">
             <img src="/logo-light.png" alt="" className="h-10 w-10 object-contain" />
-            <div className="text-2xl font-display text-white">Sampa Ceylon Tour</div>
+            <div className="text-2xl font-display text-white">Sampa Ceylon Tours</div>
           </div>
           <p className="text-sm text-cream-300">{s.site_tagline || 'Your Journey. Your Way.'}</p>
           <div className="flex items-center gap-2.5 mt-5">
@@ -75,7 +75,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-forest-700 py-4 text-center text-xs text-cream-400">
-        © {new Date().getFullYear()} Sampa Ceylon Tour. All rights reserved.
+        © {new Date().getFullYear()} Sampa Ceylon Tours. All rights reserved.
       </div>
     </footer>
   );

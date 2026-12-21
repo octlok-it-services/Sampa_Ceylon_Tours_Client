@@ -36,7 +36,7 @@ export function PublicReviewForm() {
       <div className="max-w-3xl mx-auto">
         <div className="text-center mb-10">
           <p className="text-earth-600 uppercase tracking-widest text-xs mb-3">Your Experience</p>
-          <h2 className="text-4xl md:text-5xl font-display text-forest-700">Travelled with Sampa Ceylon Tour?</h2>
+          <h2 className="text-4xl md:text-5xl font-display text-forest-700">Travelled with Sampa Ceylon Tours?</h2>
           <p className="text-charcoal-500 mt-4 leading-relaxed">
             Share your story — it helps the next traveller, and it means the world to your guide.
             Your review appears on this page after a quick check by Sampa.

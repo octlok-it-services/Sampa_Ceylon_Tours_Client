@@ -1,4 +1,4 @@
-// Sampa Ceylon Tour tourist account — admin message shown in the tourist's account.
+// Sampa Ceylon Tours tourist account — admin message shown in the tourist's account.
 import { useEffect, useState } from 'react';
 import { api } from '../../../../config/api.js';
 

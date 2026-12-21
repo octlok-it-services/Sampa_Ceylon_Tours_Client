@@ -9,7 +9,7 @@ export function WhatsAppFloat() {
   const s = settingsQ.data || {};
   const digits = String(s.contact_whatsapp || '').replace(/[^0-9]/g, '');
   if (!digits) return null;
-  const href = 'https://wa.me/' + digits + '?text=' + encodeURIComponent('Hello Sampa Ceylon Tour! I would like to plan a trip to Sri Lanka.');
+  const href = 'https://wa.me/' + digits + '?text=' + encodeURIComponent('Hello Sampa Ceylon Tours! I would like to plan a trip to Sri Lanka.');
 
   return (
     <a href={href} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"

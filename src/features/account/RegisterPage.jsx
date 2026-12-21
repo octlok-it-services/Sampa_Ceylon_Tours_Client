@@ -1,4 +1,4 @@
-// Sampa Ceylon Tour tourist account — create account (no password).
+// Sampa Ceylon Tours tourist account — create account (no password).
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../auth/hooks/useAuth.js';

@@ -12,7 +12,7 @@ export function IntroVideo() {
   const [hasSeen, setHasSeen] = useState(hasSeenIntro);
   const [showOverlay, setShowOverlay] = useState(!hasSeenIntro());
   const [videoUrl, setVideoUrl] = useState('');
-  const [brandName, setBrandName] = useState('Sampa Ceylon Tour');
+  const [brandName, setBrandName] = useState('Sampa Ceylon Tours');
   const [brandSubtitle, setBrandSubtitle] = useState('Sri Lanka Tour Guide');
   const [logoUrl, setLogoUrl] = useState('');
   const [buttonText, setButtonText] = useState('Enter Site');
@@ -42,7 +42,7 @@ export function IntroVideo() {
       return;
     }
     setVideoUrl(url);
-    setBrandName(s.intro_brand_name || 'Sampa Ceylon Tour');
+    setBrandName(s.intro_brand_name || 'Sampa Ceylon Tours');
     setBrandSubtitle(s.intro_brand_subtitle || 'Sri Lanka Tour Guide');
     setLogoUrl(s.site_logo_url || '');
     setButtonText(s.intro_video_button || 'Enter Site');

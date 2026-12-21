@@ -35,8 +35,8 @@ export function Header() {
         <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex h-16 sm:h-20 items-center justify-between">
             <Link to="/" className="flex items-center gap-2.5">
-              <img src={isHome ? '/logo-light.png' : '/logo.png'} alt="Sampa Ceylon Tour" className="h-10 w-10 object-contain" />
-              <span className={'text-lg sm:text-xl font-display font-bold whitespace-nowrap ' + brandCls}>Sampa Ceylon Tour</span>
+              <img src={isHome ? '/logo-light.png' : '/logo.png'} alt="Sampa Ceylon Tours" className="h-10 w-10 object-contain" />
+              <span className={'text-lg sm:text-xl font-display font-bold whitespace-nowrap ' + brandCls}>Sampa Ceylon Tours</span>
               <span className={'hidden 2xl:inline whitespace-nowrap text-xs ' + subCls}>Sri Lanka Tour Guide</span>
             </Link>
             <nav className="hidden lg:flex items-center gap-1">

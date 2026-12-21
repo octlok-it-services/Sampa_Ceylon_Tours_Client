@@ -1,4 +1,4 @@
-// Sampa Ceylon Tour tourist account — country list with dial codes.
+// Sampa Ceylon Tours tourist account — country list with dial codes.
 const RAW = [
   ['Afghanistan', '+93'], ['Argentina', '+54'], ['Australia', '+61'], ['Austria', '+43'],
   ['Bahrain', '+973'], ['Bangladesh', '+880'], ['Belgium', '+32'], ['Brazil', '+55'],

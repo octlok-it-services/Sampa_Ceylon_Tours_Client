@@ -84,7 +84,7 @@ export function AdminLayout() {
           <div className="flex items-center gap-2.5">
             <img src="/logo-light.png" alt="" className="h-9 w-9 object-contain" />
             <div>
-              <div className="text-lg font-display text-white leading-tight">Sampa Ceylon Tour</div>
+              <div className="text-lg font-display text-white leading-tight">Sampa Ceylon Tours</div>
               <div className="text-xs text-cream-300">Admin</div>
             </div>
           </div>

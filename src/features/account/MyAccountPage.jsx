@@ -1,4 +1,4 @@
-// Sampa Ceylon Tour tourist account — profile + my trips.
+// Sampa Ceylon Tours tourist account — profile + my trips.
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
@@ -130,7 +130,7 @@ export default function MyAccountPage() {
         <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
           <div>
             <h1 className="font-display text-3xl text-forest-700">My Trips</h1>
-            <p className="text-charcoal-500 mt-1">Ayubowan{user && user.fullName ? ', ' + user.fullName.split(' ')[0] : ''} — your Sri Lanka trips with Sampa Ceylon Tour.</p>
+            <p className="text-charcoal-500 mt-1">Ayubowan{user && user.fullName ? ', ' + user.fullName.split(' ')[0] : ''} — your Sri Lanka trips with Sampa Ceylon Tours.</p>
           </div>
           <button onClick={signOut} className="text-sm font-medium text-charcoal-500 hover:text-forest-700 underline">Sign out</button>
         </div>

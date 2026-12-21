@@ -1,4 +1,4 @@
-// Sampa Ceylon Tour tourist account — WhatsApp sign-in (email backup).
+// Sampa Ceylon Tours tourist account — WhatsApp sign-in (email backup).
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../../config/api.js';
@@ -90,7 +90,7 @@ export default function LoginPage() {
                 <button type="button" onClick={function () { setMode('whatsapp'); }} className="text-forest-700 font-medium hover:underline">Use WhatsApp instead</button>
               )}
             </p>
-            <p className="text-sm text-charcoal-500 text-center">New to Sampa Ceylon Tour? <Link to="/account/register" className="text-forest-700 font-medium hover:underline">Create an account</Link></p>
+            <p className="text-sm text-charcoal-500 text-center">New to Sampa Ceylon Tours? <Link to="/account/register" className="text-forest-700 font-medium hover:underline">Create an account</Link></p>
           </form>
         )}
       </div>

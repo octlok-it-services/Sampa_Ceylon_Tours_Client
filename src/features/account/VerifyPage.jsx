@@ -1,4 +1,4 @@
-// Sampa Ceylon Tour tourist account — emailed link lands here.
+// Sampa Ceylon Tours tourist account — emailed link lands here.
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { api } from '../../config/api.js';

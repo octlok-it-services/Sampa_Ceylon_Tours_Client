@@ -1,4 +1,4 @@
-// Sampa Ceylon Tour WhatsApp — connect WhatsApp from the dashboard.
+// Sampa Ceylon Tours WhatsApp — connect WhatsApp from the dashboard.
 import { useState } from 'react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { api } from '../../../config/api.js';
@@ -15,7 +15,7 @@ export default function WhatsAppPage() {
   const queryClient = useQueryClient();
   const [busy, setBusy] = useState(false);
   const [testPhone, setTestPhone] = useState('');
-  const [testMsg, setTestMsg] = useState('Ayubowan! This is a test message from your Sampa Ceylon Tour website.');
+  const [testMsg, setTestMsg] = useState('Ayubowan! This is a test message from your Sampa Ceylon Tours website.');
   const [testResult, setTestResult] = useState('');
 
   const q = useQuery({

@@ -17,7 +17,7 @@ export default function TripHeroBanner() {
       )}
       <div className="absolute inset-0 bg-gradient-to-t from-[#04150F]/92 via-[#04150F]/40 to-transparent sm:from-[#04150F]/85 sm:via-[#04150F]/10" />
       <div className="absolute inset-x-0 bottom-0 p-5 sm:p-8">
-        <p className="font-display uppercase tracking-[0.22em] sm:tracking-[0.35em] text-earth-300 text-[10px] sm:text-[11px] drop-shadow">Sampa Ceylon Tour · Smart Trip Builder</p>
+        <p className="font-display uppercase tracking-[0.22em] sm:tracking-[0.35em] text-earth-300 text-[10px] sm:text-[11px] drop-shadow">Sampa Ceylon Tours · Smart Trip Builder</p>
         <h2 className="font-display text-white text-[26px] leading-[1.15] sm:text-5xl font-semibold mt-2 drop-shadow-lg">Your Journey. Your Way.</h2>
         <p className="text-white/90 text-[13px] sm:text-[15px] mt-2 max-w-xl leading-relaxed drop-shadow">One island, endless stories. Pick your places on the map below — we craft the route, the days and the price around you.</p>
       </div>

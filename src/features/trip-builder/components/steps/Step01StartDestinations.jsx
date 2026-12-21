@@ -231,7 +231,7 @@ export default function Step01StartDestinations() {
                   onChange={(e) => updateField('preferredDate', e.target.value)}
                   className="input-base max-w-xs"
                 />
-                <p className="text-xs text-charcoal-400 mt-2">Not sure yet? Leave it empty — you can confirm the date with Sampa Ceylon Tour later.</p>
+                <p className="text-xs text-charcoal-400 mt-2">Not sure yet? Leave it empty — you can confirm the date with Sampa Ceylon Tours later.</p>
               </div>
             </div>
 
