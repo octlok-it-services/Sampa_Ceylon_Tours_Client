@@ -1,0 +1,38 @@
+name: Deploy client to Provider.lk
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Build client
+        env:
+          VITE_API_URL: /api/v1
+        run: |
+          npm ci
+          npm run build
+
+      - name: Set up SSH
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -p 53667 sg-shared01-da.pvtwebs.com >> ~/.ssh/known_hosts
+
+      - name: Upload built client
+        run: |
+          ssh -p 53667 -i ~/.ssh/deploy_key sampacey@sg-shared01-da.pvtwebs.com 'mkdir -p /home/sampacey/client/dist'
+          rsync -az --delete \
+            -e "ssh -p 53667 -i ~/.ssh/deploy_key" \
+            dist/ sampacey@sg-shared01-da.pvtwebs.com:/home/sampacey/client/dist/
