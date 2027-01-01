@@ -76,6 +76,9 @@ export function Footer() {
       </div>
       <div className="border-t border-forest-700 py-4 text-center text-xs text-cream-400">
         © {new Date().getFullYear()} Sampa Ceylon Tours. All rights reserved.
+            <span className="block mt-1">Website by 
+              <a href="https://www.octlok.com" target="_blank" rel="noopener noreferrer" className="text-gold-400 hover:text-gold-300 font-medium">OCTLOK IT SERVICES</a>
+            </span>
       </div>
     </footer>
   );
