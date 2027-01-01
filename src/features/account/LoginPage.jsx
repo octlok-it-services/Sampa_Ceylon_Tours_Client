@@ -11,6 +11,7 @@ export default function LoginPage() {
   const [email, setEmail] = useState('');
   const [busy, setBusy] = useState(false);
   const [sent, setSent] = useState(false);
+  const [noAccount, setNoAccount] = useState(false);
   const [error, setError] = useState('');
 
   function pickCountry(c) {
@@ -24,11 +25,13 @@ export default function LoginPage() {
     setBusy(true);
     setError('');
     try {
+      let res;
       if (mode === 'whatsapp') {
-        await api.post('/account/whatsapp-link', { phone: phone });
+        res = await api.post('/account/whatsapp-link', { phone: phone });
       } else {
-        await api.post('/account/magic-link', { email: email });
+        res = await api.post('/account/magic-link', { email: email });
       }
+      if (res && res.data && res.data.data && res.data.data.accountExists === false) setNoAccount(true);
       setSent(true);
     } catch (err) {
       const msg = err.response && err.response.data && err.response.data.error && err.response.data.error.message;
@@ -49,13 +52,19 @@ export default function LoginPage() {
         </p>
         {sent ? (
           <div className="bg-white rounded-2xl border border-cream-200 p-6 text-center">
-            <div className="text-4xl mb-3">{mode === 'whatsapp' ? '💬' : '✉️'}</div>
-            <h2 className="font-display text-xl text-forest-700 mb-2">{mode === 'whatsapp' ? 'Check your WhatsApp' : 'Check your email'}</h2>
+            <div className="text-4xl mb-3">{noAccount ? '👋' : mode === 'whatsapp' ? '💬' : '✉️'}</div>
+            <h2 className="font-display text-xl text-forest-700 mb-2">{noAccount ? 'No account yet' : mode === 'whatsapp' ? 'Check your WhatsApp' : 'Check your email'}</h2>
             <p className="text-charcoal-500 text-sm">
               {mode === 'whatsapp'
-                ? <span>If an account exists for <strong>{phone}</strong>, a sign-in link is on its way to WhatsApp. It is valid for 30 minutes.</span>
-                : <span>If an account exists for <strong>{email}</strong>, a sign-in link is on its way. It is valid for 30 minutes.</span>}
+                ? <span>A sign-in link is on its way to WhatsApp for <strong>{phone}</strong>. It is valid for 30 minutes.</span>
+                : <span>A sign-in link is on its way to <strong>{email}</strong>. It is valid for 30 minutes.</span>}
             </p>
+            {noAccount && (
+              <div>
+                <p className="text-charcoal-500 text-sm mt-3">We could not find an account for <strong>{mode === 'whatsapp' ? phone : email}</strong>. Create a free account first - it takes less than a minute, no password needed.</p>
+                <Link to="/account/register" className="btn-primary inline-block mt-5">Create free account</Link>
+              </div>
+            )}
           </div>
         ) : (
           <form onSubmit={submit} className="bg-white rounded-2xl border border-cream-200 p-6 space-y-4">
