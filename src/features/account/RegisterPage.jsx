@@ -29,7 +29,8 @@ export default function RegisterPage() {
       const r = await api.post('/account/register', form);
       if (r.data.data && r.data.data.instant) {
         setSession(r.data.data.user, r.data.data.accessToken);
-        navigate('/my-account', { replace: true });
+        const pendingTour = localStorage.getItem('sltg.pendingTour');
+        navigate(pendingTour ? '/tours/' + pendingTour : '/my-account', { replace: true });
         return;
       }
       setSent(true);

@@ -19,7 +19,8 @@ export default function VerifyPage() {
     api.post('/account/verify', { email: email, token: token })
       .then(function (r) {
         setSession(r.data.data.user, r.data.data.accessToken);
-        navigate('/my-account', { replace: true });
+        const pendingTour = localStorage.getItem('sltg.pendingTour');
+        navigate(pendingTour ? '/tours/' + pendingTour : '/my-account', { replace: true });
       })
       .catch(function (err) {
         const msg = err.response && err.response.data && err.response.data.error && err.response.data.error.message;
