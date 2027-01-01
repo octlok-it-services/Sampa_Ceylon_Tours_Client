@@ -41,7 +41,7 @@ export function PopularExperiences() {
                 <h3 className="text-xl font-display text-cream-50 mb-2">{t.title}</h3>
                 {t.shortDescription && <p className="text-sm text-cream-300 line-clamp-2">{t.shortDescription}</p>}
                 {t.estimatedPriceLkr && (
-                  <div className="mt-4 text-earth-300 font-medium">From LKR {t.estimatedPriceLkr.toLocaleString()}</div>
+                  <div className="mt-4 text-earth-300 font-medium">From ${t.estimatedPriceLkr.toLocaleString()}</div>
                 )}
               </div>
             </Link>

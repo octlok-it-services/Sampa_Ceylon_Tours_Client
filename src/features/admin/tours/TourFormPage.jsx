@@ -197,7 +197,7 @@ export default function TourFormPage() {
             <FormField label="Max travelers">
               <Input type="number" min="1" value={form.maxTravelers} onChange={(e) => field('maxTravelers', e.target.value)} />
             </FormField>
-            <FormField label="Price (LKR)" hint="Estimated starting price">
+            <FormField label="Price (USD)" hint="Per person, e.g. 6 means $6">
               <Input type="number" min="0" step="0.01" value={form.estimatedPriceLkr} onChange={(e) => field('estimatedPriceLkr', e.target.value)} />
             </FormField>
             <FormField label="Sort order">

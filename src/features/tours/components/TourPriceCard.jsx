@@ -6,10 +6,10 @@ export function TourPriceCard({ tour }) {
     <div className="sticky top-24 bg-white rounded-2xl border border-cream-200 shadow-lg p-6">
       <div className="text-sm text-charcoal-400 mb-1">Estimated price</div>
       <div className="text-3xl font-display text-forest-700 mb-1">
-        {formatLkr(tour.estimatedPriceLkr)}
+        {'$' + Number(tour.estimatedPriceLkr).toLocaleString()}
       </div>
       <div className="text-xs text-charcoal-400 mb-4">
-        per group · final quotation confirmed by guide
+        per person · final quotation confirmed by Sampa
       </div>
       <div className="space-y-2 text-sm mb-6">
         <div className="flex justify-between">

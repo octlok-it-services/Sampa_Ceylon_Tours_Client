@@ -85,7 +85,7 @@ export default function ToursPage() {
                 {t.shortDescription && <p className="text-sm text-charcoal-500 mb-4 line-clamp-2">{t.shortDescription}</p>}
                 <div className="mt-auto flex items-center justify-between">
                   {t.estimatedPriceLkr ? (
-                    <span className="text-forest-700 font-semibold">From LKR {t.estimatedPriceLkr.toLocaleString()}</span>
+                    <span className="text-forest-700 font-semibold">From ${t.estimatedPriceLkr.toLocaleString()}</span>
                   ) : <span />}
                   <span className="text-sm text-forest-600 group-hover:underline">View details →</span>
                 </div>

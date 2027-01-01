@@ -65,7 +65,7 @@ export default function TourListPage() {
               <span className="text-xs">{t.durationDays} day{t.durationDays === 1 ? '' : 's'}</span>
             )},
             { key: 'price', label: 'Price', align: 'right', render: (t) => (
-              <span className="text-xs font-medium text-forest-700">{t.estimatedPriceLkr !== null ? formatLkr(t.estimatedPriceLkr) : '—'}</span>
+              <span className="text-xs font-medium text-forest-700">{t.estimatedPriceLkr !== null ? '$' + Number(t.estimatedPriceLkr).toLocaleString() : '—'}</span>
             )},
             { key: 'flags', label: 'Status', align: 'center', render: (t) => (
               <div className="flex flex-col gap-0.5 items-center">
